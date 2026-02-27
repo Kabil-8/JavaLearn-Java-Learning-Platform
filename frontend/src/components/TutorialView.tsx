@@ -105,7 +105,7 @@ export function TutorialView({ tutorial, onComplete, darkMode = true }: Tutorial
       try {
         setLoadingQuiz(true);
         
-        const response = await fetch('https://javalearn-dac0.onrender.com/api/quizzes', {
+        const response = await fetch('https://javalearn-java-learning-platform-1.onrender.com/api/quizzes', {
           headers: getAuthHeaders()
         });
         
@@ -121,7 +121,7 @@ export function TutorialView({ tutorial, onComplete, darkMode = true }: Tutorial
               
               // Check if tutorial is already completed
               try {
-                const progressResponse = await fetch('https://javalearn-dac0.onrender.com/api/progress', {
+                const progressResponse = await fetch('https://javalearn-java-learning-platform-1.onrender.com/api/progress', {
                   headers: getAuthHeaders()
                 });
                 if (progressResponse.ok) {
@@ -195,7 +195,7 @@ const runJavaCode = async (code: string): Promise<CompilerOutput> => {
         return;
       }
       
-      const response = await fetch('https://javalearn-dac0.onrender.com/api/progress/complete', {
+      const response = await fetch('https://javalearn-java-learning-platform-1.onrender.com/api/progress/complete', {
         method: 'POST',
         headers: getAuthHeaders(),
         body: JSON.stringify({ tutorialId: tutorial._id }),

@@ -168,7 +168,7 @@ export default function EnhancedAdminDashboard() {
         'Content-Type': 'application/json'
       };
 
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
 
       // Fetch stats
       try {
@@ -237,7 +237,7 @@ export default function EnhancedAdminDashboard() {
   const handleExportData = async (type: string) => {
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       const response = await fetch(`${baseUrl}/admin/export/${type}`, {
         headers: {
@@ -278,7 +278,7 @@ export default function EnhancedAdminDashboard() {
 
       try {
         const token = localStorage.getItem("token");
-        const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+        const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
         
         const text = await file.text();
         const data = JSON.parse(text);
@@ -317,7 +317,7 @@ export default function EnhancedAdminDashboard() {
   const handleCreateUser = async (userData: any) => {
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       const response = await fetch(`${baseUrl}/admin/users`, {
         method: 'POST',
@@ -346,7 +346,7 @@ export default function EnhancedAdminDashboard() {
   const handleUpdateUser = async (userId: string, userData: any) => {
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       const response = await fetch(`${baseUrl}/admin/users/${userId}`, {
         method: 'PUT',
@@ -377,7 +377,7 @@ export default function EnhancedAdminDashboard() {
     
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       const response = await fetch(`${baseUrl}/admin/users/${userId}`, {
         method: 'DELETE',
@@ -405,7 +405,7 @@ export default function EnhancedAdminDashboard() {
   const handleCreateTutorial = async (tutorialData: any) => {
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       const response = await fetch(`${baseUrl}/tutorials`, {
         method: 'POST',
@@ -464,7 +464,7 @@ export default function EnhancedAdminDashboard() {
     
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       const response = await fetch(`${baseUrl}/admin/tutorials/${tutorialId}`, {
         method: 'DELETE',
@@ -492,7 +492,7 @@ export default function EnhancedAdminDashboard() {
   const handleCreateQuiz = async (quizData: any) => {
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       const response = await fetch(`${baseUrl}/quizzes`, {
         method: 'POST',
@@ -521,7 +521,7 @@ export default function EnhancedAdminDashboard() {
   const handleUpdateQuiz = async (quizId: string, quizData: any) => {
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       // First update the quiz
       const updateResponse = await fetch(`${baseUrl}/quizzes/${quizId}`, {
@@ -577,7 +577,7 @@ export default function EnhancedAdminDashboard() {
     
     try {
       const token = localStorage.getItem("token");
-      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api';
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api';
       
       const response = await fetch(`${baseUrl}/admin/quizzes/${quizId}`, {
         method: 'DELETE',

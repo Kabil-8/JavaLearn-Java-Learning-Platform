@@ -48,7 +48,7 @@ export interface WebSocketCallbacks {
 
 export class JavaCompiler {
     // Base URL for API endpoints
-    private static BASE_URL = 'https://javalearn-dac0.onrender.com/api';
+    private static BASE_URL = 'https://javalearn-java-learning-platform-1.onrender.com/api';
     private static WS_URL = 'wss://javalearn-2.onrender.com/ws/compile';
 
     // Main method to run code - uses HTTP as fallback

@@ -1,4 +1,4 @@
-const API_BASE_URL = 'https://javalearn-dac0.onrender.com/api'; // ✅ Backend base URL
+const API_BASE_URL = 'https://javalearn-java-learning-platform-1.onrender.com/api';
 
 class ApiClient {
   constructor() {

@@ -58,7 +58,7 @@ export const apiClient = {
         throw new Error('No authentication token found');
       }
 
-      const response = await fetch('https://javalearn-dac0.onrender.com/api/topics', {
+      const response = await fetch('https://javalearn-java-learning-platform-1.onrender.com/api/topics', {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json',
@@ -91,7 +91,7 @@ export const apiClient = {
         throw new Error('No authentication token found');
       }
 
-      const response = await fetch(`https://javalearn-dac0.onrender.com/api/tutorials/${tutorialId}`, {
+      const response = await fetch(`https://javalearn-java-learning-platform-1.onrender.com/api/tutorials/${tutorialId}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json',
@@ -132,7 +132,7 @@ export const apiClient = {
         ...(topic && { topic })
       });
 
-      const response = await fetch(`https://javalearn-dac0.onrender.com/api/tutorials?${params}`, {
+      const response = await fetch(`https://javalearn-java-learning-platform-1.onrender.com/api/tutorials?${params}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json',
@@ -162,7 +162,7 @@ export const apiClient = {
         throw new Error('No authentication token found');
       }
 
-      const response = await fetch('https://javalearn-dac0.onrender.com/api/progress/complete', {
+      const response = await fetch('https://javalearn-java-learning-platform-1.onrender.com/api/progress/complete', {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -196,7 +196,7 @@ export const apiClient = {
         throw new Error('No authentication token found');
       }
 
-      const response = await fetch('https://javalearn-dac0.onrender.com/api/progress', {
+      const response = await fetch('https://javalearn-java-learning-platform-1.onrender.com/api/progress', {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json',
@@ -237,7 +237,7 @@ export const apiClient = {
         throw new Error('No authentication token found');
       }
 
-      const response = await fetch('https://javalearn-dac0.onrender.com/api/compile/java', {
+      const response = await fetch('https://javalearn-java-learning-platform-1.onrender.com/api/compile/java', {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -267,7 +267,7 @@ export const apiClient = {
         throw new Error('No authentication token found');
       }
 
-      const response = await fetch(`https://javalearn-dac0.onrender.com/api/submissions?limit=${limit}`, {
+      const response = await fetch(`https://javalearn-java-learning-platform-1.onrender.com/api/submissions?limit=${limit}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json',

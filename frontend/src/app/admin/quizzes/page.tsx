@@ -78,7 +78,7 @@ export default function QuizzesManagement() {
   const fetchQuizzes = async () => {
     try {
       const token = localStorage.getItem("token");
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api'}/quizzes`, {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api'}/quizzes`, {
         headers: { 
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json'
@@ -99,7 +99,7 @@ export default function QuizzesManagement() {
   const fetchTopics = async () => {
     try {
       const token = localStorage.getItem("token");
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api'}/topics`, {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api'}/topics`, {
         headers: { 
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json'
@@ -208,8 +208,8 @@ export default function QuizzesManagement() {
     try {
       const token = localStorage.getItem("token");
       const url = editingQuiz 
-        ? `${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api'}/quizzes/${editingQuiz._id}`
-        : `${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api'}/quizzes`;
+        ? `${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api'}/quizzes/${editingQuiz._id}`
+        : `${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api'}/quizzes`;
       
       const method = editingQuiz ? 'PUT' : 'POST';
 
@@ -249,7 +249,7 @@ export default function QuizzesManagement() {
     
     try {
       const token = localStorage.getItem("token");
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-dac0.onrender.com/api'}/admin/quizzes/${quizId}`, {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://javalearn-java-learning-platform-1.onrender.com/api'}/admin/quizzes/${quizId}`, {
         method: 'DELETE',
         headers: { 
           'Authorization': `Bearer ${token}`,
